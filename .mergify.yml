@@ -1,0 +1,9 @@
+merge_protections_settings:
+  auto_merge_conditions:
+    - -from-fork
+merge_protections:
+  - name: ci
+    if:
+      - base = main
+    success_conditions:
+      - check-success = ci
